@@ -1,0 +1,55 @@
+/* Lumen Harvest — page chrome around the game canvas.
+   The game itself is drawn entirely on the canvas in game.js,
+   so this file only frames the stage. No external assets. */
+
+* {
+  box-sizing: border-box;
+}
+
+html,
+body {
+  margin: 0;
+  padding: 0;
+  min-height: 100%;
+  background: #0b1026;
+}
+
+body {
+  font-family: "Trebuchet MS", "Segoe UI", Verdana, sans-serif;
+  color: #f4ead5;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.stage {
+  width: 100%;
+  max-width: 1000px;
+  padding: 16px;
+  text-align: center;
+}
+
+canvas {
+  display: block;
+  width: 100%;
+  max-width: 960px;
+  height: auto;
+  margin: 0 auto;
+  border-radius: 14px;
+  border: 3px solid #3d2b63;
+  box-shadow:
+    0 0 0 2px #1b1440,
+    0 0 42px rgba(255, 196, 66, 0.25),
+    0 18px 50px rgba(0, 0, 0, 0.55);
+  background: #0b1026;
+  cursor: crosshair;
+  /* Keep the canvas crisp on high-density screens. */
+  image-rendering: auto;
+}
+
+.hint {
+  margin: 12px 0 0;
+  font-size: 14px;
+  line-height: 1.5;
+  color: #b9a8d8;
+}

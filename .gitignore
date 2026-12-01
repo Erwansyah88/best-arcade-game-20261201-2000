@@ -1,0 +1,6 @@
+# Generated dossier output from `node main.ts` — the grader writes its
+# own copy into MAKEFUN_OUTPUT_DIR, so this never ships.
+out/
+# Local scratch (grader sims, screenshot staging) — never part of the entry.
+sim/
+shots-tmp/
